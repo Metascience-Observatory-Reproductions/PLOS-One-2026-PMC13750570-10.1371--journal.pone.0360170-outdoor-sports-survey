@@ -1,0 +1,4 @@
+Teaching_risk cells with draw 16: 31, pattern 1110000110000001101010111001111
+Personal_risk cells with draw 16: 20, pattern 10000111110111111010
+Teaching_risk pattern, 3009 seeds: hits []
+Personal_risk pattern, seed 42: uniform-split hits [], low-bit hits []

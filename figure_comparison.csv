@@ -1,0 +1,9 @@
+figure,group,dimension,n_file,file_cells_reproduced,file_min,file_max,file_peak_score,file_peak_density,published_peak_score,published_peak_density
+Fig 3,freshmen,Teaching_risk,94,92,7,15,14.2,0.159,33.2,0.067
+Fig 3,freshmen,Personal_risk,94,86,6,15,14.3,0.139,32.6,0.156
+Fig 3,freshmen,Competition_risk,94,94,4,11,10.5,0.149,24.5,0.089
+Fig 3,freshmen,Equipment_risk,94,94,3,10,9.7,0.15,9.2,0.089
+Fig 4,upper-grade students,Teaching_risk,236,223,7,15,14.3,0.136,28.2,0.067
+Fig 4,upper-grade students,Personal_risk,236,224,6,15,13.6,0.129,35.7,0.134
+Fig 4,upper-grade students,Competition_risk,236,236,4,11,10.7,0.134,22.3,0.111
+Fig 4,upper-grade students,Equipment_risk,236,236,3,10,9.6,0.14,13.3,0.089
