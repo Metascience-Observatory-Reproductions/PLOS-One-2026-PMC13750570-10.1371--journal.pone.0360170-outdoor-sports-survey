@@ -12,7 +12,7 @@
   score are that same draw plus or minus a small random integer. Duration is 30 minutes × frequency
   ± 10.
 - The 35 cells that differ are all cells where the program's value before capping is exactly 16;
-  in the sheet these cells hold 13, 14 or 15.
+  in the sheet these cells hold 13 or 14.
 - The paper presents the file as "de-identified responses from 330 participants" and does not say
   that any values were simulated.
 - The sheet does not match the paper's own sample description or its grade comparisons. For
